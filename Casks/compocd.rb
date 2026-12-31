@@ -4,21 +4,21 @@ cask "compocd" do
 
   on_macos do
     on_arm do
-      sha256 "f4059e0eb797612e3dc7fcba783f740bac1db675af9681be0b24d8fec894b3b4"
+      sha256 "aa34379842bc8713d089222a2fbb5bd8127acefaa0e689f573d730321aee5413"
       url "https://github.com/EErikas/CompoCD/releases/download/v#{version}/compocd_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "5c95930d19fcc1e2a9e0213e7019fb73ecf137c6c2b704beb9d6072710673d10"
+      sha256 "0692d9c07fa9e5da7841193e88491d6591bdea2f0bb1461de5783d620ace3c35"
       url "https://github.com/EErikas/CompoCD/releases/download/v#{version}/compocd_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "2c2ea260d9752da6855c116711d50d70390b74b08477caa7581584c073c49c3f"
+      sha256 "66bbbbfc14984221e507cf308f22359a2779ddd8201d62649203f13a2fba5d68"
       url "https://github.com/EErikas/CompoCD/releases/download/v#{version}/compocd_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "c0c6ac65105eb9caa6bf0814c84a56e22ab6adba6d15a97e948bfd5658b33534"
+      sha256 "480efc7e47bca3229aab1db25c6fed1ed298636537d38c2e710e53e110cf50c2"
       url "https://github.com/EErikas/CompoCD/releases/download/v#{version}/compocd_#{version}_linux_amd64.tar.gz"
     end
   end
